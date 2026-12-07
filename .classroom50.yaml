@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k0701"
+secret: "nmm2dsr0"
+owner:
+  username: "dghvhhhugvv"
+  id: 337919246
+  accepted_at: "2026-12-07T02:47:02Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task0701-func_basic"
+  branch: "main"
